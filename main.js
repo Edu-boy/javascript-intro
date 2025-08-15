@@ -38,7 +38,7 @@ console.log(p.split(', '));
 //Arrays- variables that hold multiple values
 
 const fruits =['apples', 'oranges', 'pears',];
-console.log(fruits);
+console.table(fruits);
 //if we want to access only one
 console.log(fruits[2]);
 //if we want to add to the end
@@ -76,13 +76,44 @@ console.log(person.firstName, person.lastName);
 console.log(person.hobbies[1]);
 console.log(person.address.city);
 
-//LOOPS
-//FOR LOOP
-for (let index = 0; index < 10; index++) {
-    console.log(index);
+
+for(let a =0; a< 10; a++){
+    console.log(a);
+    
 }
 
-//forEach, Map, Filter
+const todos =[
+    {
+        id: 1,
+        text: 'I am at home',
+        isCool: false
+    },
+    {
+        id: 1,
+        text: 'He is here',
+        isCool: true
+    },
+    {
+        id: 1,
+        text: 'Today is Monday',
+        isCool: false
+    }, 
+    {
+        id: 1,
+        text: 'I am coding',
+        isCool: true
+    }
+]
+
+for(let todo of todos){
+    console.log(todo);
+    
+}
+
+console.log(todos[2].text.length);
+
+
+
 
     
 
